@@ -1,0 +1,301 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+  background: #0b0f19;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #1f2937;
+}
+
+.navbar h2 {
+  font-size: 20px;
+}
+
+.navbar nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 10%;
+  min-height: 100vh;
+  background: #0f172a;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+}
+
+.hero-text h2 {
+  font-size: 22px;
+  color: #38bdf8;
+  margin: 10px 0;
+}
+
+.hero-text p {
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+/* BOTÕES HERO */
+.hero-buttons {
+  display: flex;
+  justify-content: center; /* CENTRALIZA */
+  gap: 15px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: #38bdf8;
+  color: #000;
+}
+
+.btn-secondary {
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+}
+
+/* VÍDEO */
+#avatar-video {
+  width: 320px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+#avatar-video:hover {
+  transform: scale(1.05);
+}
+
+/* SEÇÕES */
+section {
+  padding: 40px 20px;
+  text-align: center;
+  scroll-margin-top: 80px;
+}
+
+section h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+/* ===== TECNOLOGIAS ===== */
+#tech .cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 4 por linha */
+  gap: 20px;
+  margin-top: 30px;
+}
+
+#tech .card {
+  background: #111827;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+#tech .card img {
+  width: 35px;
+  margin-bottom: 8px;
+}
+
+#tech .card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== GRID PADRÃO (CONTATO) ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #111827;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 30px;
+  margin-bottom: 10px;
+}
+
+/* PROJETOS */
+.grid-projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card-projeto {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card-projeto:hover {
+  transform: translateY(-5px);
+}
+
+/* BOTÕES PROJETO */
+.botoes-projeto {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-projeto {
+  padding: 8px 14px;
+  background: #38bdf8;
+  color: #000;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.btn-codigo {
+  padding: 8px 14px;
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* BOTÃO VER MAIS */
+#btn-ver-mais {
+  margin-top: 30px;
+  padding: 12px 25px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#btn-ver-mais:hover {
+  transform: translateY(-3px);
+}
+
+/* ESCONDIDOS */
+.extra {
+  display: none;
+}
+
+.breve {
+  color: #999;
+  font-style: italic;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #1f2937;
+  color: #aaa;
+}
+
+/* RESPONSIVO */
+@media (max-width: 1024px) {
+  #tech .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #avatar-video {
+    margin-top: 20px;
+  }
+
+  #tech .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== PROJETOS 4x4 ===== */
+#projetos .grid-projetos {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* ===== CONTATO 4x4 ===== */
+#contato .cards {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  #projetos .grid-projetos,
+  #contato .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Celular */
+@media (max-width: 768px) {
+  #projetos .grid-projetos,
+  #contato .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* remove estilo padrão dos links nos cards */
+#contato a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
